@@ -27,10 +27,18 @@
 	const CodePlaygroundRunner = lib.CodePlaygroundRunner;
 	const ScreenfullButton = lib.ScreenfullButton;
 	const DemoToolbar = lib.DemoToolbar;
+	const LevaToolbar = lib.LevaToolbar;
 	const DemoStage = lib.DemoStage;
+	const LevaStage = lib.LevaStage;
+	const LevaLayout = lib.LevaLayout;
+	const LevaWorkbench = lib.LevaWorkbench;
+	const LevaNavbar = lib.LevaNavbar;
+	const LevaFooter = lib.LevaFooter;
+	const LevaPage = lib.LevaPage;
 	const ComponentDocs = lib.ComponentDocs;
 	const SplitPane = lib.SplitPane;
 	const DemoTabs = lib.DemoTabs;
+	const LevaTabs = lib.LevaTabs;
 
 	exports.CodePlayground = CodePlayground;
 	exports.CodePlaygroundDialog = CodePlaygroundDialog;
@@ -41,6 +49,14 @@
 	exports.DemoTabs = DemoTabs;
 	exports.DemoToolbar = DemoToolbar;
 	exports.DownloadExampleButton = DownloadExampleButton;
+	exports.LevaFooter = LevaFooter;
+	exports.LevaLayout = LevaLayout;
+	exports.LevaNavbar = LevaNavbar;
+	exports.LevaPage = LevaPage;
+	exports.LevaStage = LevaStage;
+	exports.LevaTabs = LevaTabs;
+	exports.LevaToolbar = LevaToolbar;
+	exports.LevaWorkbench = LevaWorkbench;
 	exports.PropsPanel = PropsPanel;
 	exports.PropsPlayground = PropsPlayground;
 	exports.ScreenfullButton = ScreenfullButton;
